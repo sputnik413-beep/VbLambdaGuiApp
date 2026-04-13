@@ -1,0 +1,15 @@
+# ビルド結果（実行ファイルなど）
+[Bb]in/
+[Ob]j/
+
+# VS Code の設定
+.vscode/
+
+# OSが生成する一時ファイル
+Thumbs.db
+.DS_Store
+
+# .NETの一時ファイル
+*.user
+*.userosscache
+*.sln.docstates

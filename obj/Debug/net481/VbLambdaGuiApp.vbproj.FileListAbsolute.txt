@@ -1,0 +1,14 @@
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambdaGuiApp.vbproj.AssemblyReference.cache
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambdaGuiApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambdaGuiApp.AssemblyInfoInputs.cache
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambdaGuiApp.AssemblyInfo.vb
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambdaGuiApp.vbproj.CoreCompileInputs.cache
+C:\work\VbLambdaGuiApp\bin\Debug\net481\VbLambdaGuiApp.exe.config
+C:\work\VbLambdaGuiApp\bin\Debug\net481\VbLambdaGuiApp.exe
+C:\work\VbLambdaGuiApp\bin\Debug\net481\VbLambdaGuiApp.pdb
+C:\work\VbLambdaGuiApp\bin\Debug\net481\AWSSDK.Core.dll
+C:\work\VbLambdaGuiApp\bin\Debug\net481\AWSSDK.Lambda.dll
+C:\work\VbLambdaGuiApp\bin\Debug\net481\Newtonsoft.Json.dll
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambda.9B0DDD6B.Up2Date
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambdaGuiApp.exe
+C:\work\VbLambdaGuiApp\obj\Debug\net481\VbLambdaGuiApp.pdb
